@@ -4,9 +4,11 @@
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white">
+  <img alt="Environment" src="https://img.shields.io/badge/Environment-GitHub%20Codespaces-181717?logo=github&logoColor=white">
   <img alt="Course" src="https://img.shields.io/badge/Course-BCA151%20Operating%20Systems%20Lab-8B0000">
-  <img alt="Concepts" src="https://img.shields.io/badge/Concepts-Threads%20%7C%20join%20%7C%20Lock-0077B6">
-  <img alt="Tasks" src="https://img.shields.io/badge/Tasks-4%2F4-2EA043">
+  <img alt="Tasks" src="https://img.shields.io/badge/Tasks-4-0077B6">
+  <img alt="Topic" src="https://img.shields.io/badge/Topic-Multithreading-E07B39">
+  <img alt="Synchronization" src="https://img.shields.io/badge/Synchronization-join%20%26%20Lock-6F42C1">
   <img alt="Dependencies" src="https://img.shields.io/badge/Dependencies-None-lightgrey">
   <img alt="Status" src="https://img.shields.io/badge/Status-Completed-4c1">
 </p>
